@@ -7,7 +7,7 @@
 #### Heading 4
 
 ##### Heading 5
-![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
+<img src='Github-Mark.png' />
 ###### Heading 6
 
 |col1|col2|col3|
